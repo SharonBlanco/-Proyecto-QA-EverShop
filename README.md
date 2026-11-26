@@ -14,6 +14,7 @@ Contiene pruebas E2E para EverShop escritas con [Playwright](https://playwright.
 | **Total** | **11 requerimientos** | | **54** |
 
 En QAtlas hay 60 casos registrados (ES-TC-1 a ES-TC-60): 54 automatizados en este repositorio y 6 que se ejecutan de forma manual (ES-TC-4, ES-TC-9, ES-TC-29, ES-TC-44, ES-TC-45 y ES-TC-46).
+<img width="1909" height="900" alt="image" src="https://github.com/user-attachments/assets/ec03367b-ecd8-4754-9fe6-bdd20b3544a0" />
 
 Las pruebas cubren registro e inicio de sesión, cierre de sesión, idiomas, productos, búsqueda y filtros, carrito, checkout e historial de pedidos. También incluyen verificaciones de rendimiento, integración con API/base de datos y validaciones funcionales.
 
